@@ -534,10 +534,13 @@ you've been calculating about appear under the oxide.
 
 You now have a schematic of a real logic gate, sized by you against a criterion you chose and
 verified against a simulation to five digits. **AD104: Layout** takes this file and asks you to draw
-it as geometry in Magic. Every transistor becomes a rectangle of diffusion under a stripe of poly,
-and every net becomes metal with a width and a spacing. Then Magic runs **DRC** to check that a fab
+it as geometry. Every transistor becomes a rectangle of diffusion under a stripe of poly, and every
+net becomes metal with a width and a spacing. Then Magic runs **DRC** to check that a fab
 could make what you drew, and netgen runs **LVS** to show that what you drew is the same circuit as
 your schematic, node for node and device for device.
+
+AD104 comes in two versions, AD104-K in KLayout and AD104-M in Magic, and you take one of them.
+The two pictures in this section come from Magic, which you draw in if you take AD104-M.
 
 This is the foundry's own inverter, `sky130_fd_sc_hd__inv_1`, opened in Magic:
 
@@ -548,19 +551,22 @@ interconnect, crosses both channels as the single poly stripe in the middle, and
 interconnect. These are the nets on your schematic: `A` is `in`, `Y` is `out`, and the
 VPWR and VGND rails along the top and bottom are `vdd` and `0`, all drawn here as rectangles.
 
-The geometry has to obey design rules, and Magic checks them continuously while you paint. If you
-drop a metal1 shape 0.04 µm from the power rail, Magic tells you before you've even finished the
-wire:
+The geometry has to obey design rules, and Magic checks them continuously while you paint in it.
+If you drop a metal1 shape 0.04 µm from the power rail, Magic tells you before you've even finished
+the wire:
 
 ![Magic showing a design-rule violation: a metal1 stub painted too close to the VPWR rail, the violation hatched in white, DRC=2 in the toolbar, and `drc why` in the console printing "Metal1 spacing < 0.14um (met1.2)"](../assets/img/ad103-magic-drc-spacing.png)
 
 The white hatch is the error region, `DRC=2` in the toolbar counts errors live as you edit, and
 `drc why` names the rule that was broken: `Metal1 spacing < 0.14um (met1.2)`.
 
+AD104-K has no live check like this. You run Magic's DRC yourself when you want it, from the Magic
+menu that the course's KLayout plugin adds.
+
 Three things from AD103 come back in AD104:
 
-- **$W$ and $L$ are geometry.** In Magic you draw them with a mouse instead of typing them, so the
-  `W=1` versus `W=1u` trap disappears, because there's no number to put a unit on.
+- **$W$ and $L$ are geometry.** In either version you draw them with a mouse instead of typing
+  them, so the `W=1` versus `W=1u` trap disappears, because there's no number to put a unit on.
 - **`nf=2`**, the multi-finger device from Lab 04 that changed the current by 4.5 % with no change
   to $W$ or $L$, becomes a picture: two gate stripes sharing a drain.
 - **Unit devices in an array**, from the current mirror. AD104 is where you see what a mirror looks
