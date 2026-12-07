@@ -1,6 +1,6 @@
 # AD103 Lab 02 - the diode's I-V curve
 #
-# Runs in a bare hpretl/iic-osic-tools:2026.08 container with no environment
+# Runs in a bare hpretl/iic-osic-tools:2026.11 container with no environment
 # setup. PDK_ROOT is already /foss/pdks inside the image, and this file pins it
 # anyway, so nothing here depends on PDK, .designinit, or which directory you
 # started in.

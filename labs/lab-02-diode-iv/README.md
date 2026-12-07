@@ -6,7 +6,7 @@ steps and the expected output, so this file is only a quick reference to the pac
 
 ## Run it
 
-Inside the workbench container (`hpretl/iic-osic-tools:2026.08`):
+Inside the workbench container (`hpretl/iic-osic-tools:2026.11`):
 
 ```bash
 cd labs/lab-02-diode-iv

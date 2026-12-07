@@ -14,7 +14,7 @@ if both files agree on it. This command prints the XSchem version and then the f
 `keys.help`:
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" hpretl/iic-osic-tools:2026.08 --skip \
+docker run --rm --user "$(id -u):$(id -g)" hpretl/iic-osic-tools:2026.11 --skip \
   bash -c 'xschem --version; cat /foss/tools/xschem/share/xschem/keys.help'
 ```
 
@@ -264,7 +264,7 @@ tell you whether it worked. Check the netlist itself instead of `$?`.
 ### Wrong PDK
 
 ```bash
-docker run --rm ... hpretl/iic-osic-tools:2026.08 --skip bash -c 'echo "PDK=$PDK"'
+docker run --rm ... hpretl/iic-osic-tools:2026.11 --skip bash -c 'echo "PDK=$PDK"'
 ```
 
 ```

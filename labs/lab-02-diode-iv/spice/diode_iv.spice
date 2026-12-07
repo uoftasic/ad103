@@ -4,7 +4,7 @@
 * sky130_fd_pr__diode_pw2nd_05v5: an n+ diffusion sitting in the p-well,
 * which is the plainest pn junction SkyWater will sell you.
 *
-* Runs inside hpretl/iic-osic-tools:2026.08:   ngspice -b spice/diode_iv.spice
+* Runs inside hpretl/iic-osic-tools:2026.11:   ngspice -b spice/diode_iv.spice
 *
 * UNITS, and this is the whole ballgame:
 *   area  is in SQUARE MICRONS.  area=1  is a 1 um x 1 um junction.

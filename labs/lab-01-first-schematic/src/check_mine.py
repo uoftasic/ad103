@@ -21,7 +21,7 @@ LAB = Path(__file__).resolve().parent.parent
 NETLIST = LAB / "xschem" / "simulation" / "my_probe.spice"
 RESULTS = LAB / "results"
 
-# Measured on hpretl/iic-osic-tools:2026.08, from the XSchem netlist - which
+# Measured on hpretl/iic-osic-tools:2026.11, from the XSchem netlist - which
 # carries the diffusion parasitics the symbol computes, so it is 0.02 % below
 # the bare hand-written deck's number.
 REF_W = "2"

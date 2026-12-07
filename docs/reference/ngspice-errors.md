@@ -6,7 +6,7 @@ you get one wrong.
 Four analyses, and the `meas` command that turns their results into numbers, cover everything in
 AD103 and most of second year. Each deck below is a complete file that ships in a lab package, so
 you never have to retype one, and every output shown on this page came from running that file in
-`hpretl/iic-osic-tools:2026.08` with ngspice 47.
+`hpretl/iic-osic-tools:2026.11` with ngspice 47.
 
 ```bash
 cd labs/survival-card
@@ -403,7 +403,7 @@ which here is `nfet_01v8` bin 5. `make clean` removes the file.
 | `Error: incomplete or empty netlist` / `no simulations run!` | nothing by itself. This is the second message, and the real error is a few lines above it. |
 | `Error: Library …/osdi/psp103.osdi couldn't be loaded!` | nothing at all. Some image builds print several of these at the start of every run; see [above](../reference/ngspice-errors.md#osdi-error-lines). |
 | `Error: unknown subckt: xd1 a 0 sky130_fd_pr__diode_pw2nd_05v5 area=1 perim=4`, then `Error: incomplete or empty netlist` | one of two things: there is **no `.lib` line**, or the **model name is misspelled**. The error quotes your device line rather than the cause. Check the `.lib` line first, because that's the more common one. |
-| `make: ngspice: No such file or directory` | ran `make` on your own machine instead of in the workbench container. The labs need `hpretl/iic-osic-tools:2026.08`. |
+| `make: ngspice: No such file or directory` | ran `make` on your own machine instead of in the workbench container. The labs need `hpretl/iic-osic-tools:2026.11`. |
 
 ### Diode sizes that give no error
 
