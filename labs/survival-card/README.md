@@ -13,7 +13,7 @@ cd labs/survival-card
 make            # all six decks and a verdict, about a minute
 ```
 
-It runs in a bare `hpretl/iic-osic-tools:2026.08` container with no environment setup, because
+It runs in a bare `hpretl/iic-osic-tools:2026.11` container with no environment setup, because
 the image already has `PDK_ROOT` at `/foss/pdks` (and the `Makefile` pins it there anyway).
 
 | Command | What it does |

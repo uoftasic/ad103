@@ -56,7 +56,7 @@ include in your question.
 
 ## The workbench
 
-This course is pinned to the workbench image **`hpretl/iic-osic-tools:2026.08`**, which ships
+This course is pinned to the workbench image **`hpretl/iic-osic-tools:2026.11`**, which ships
 **XSchem 3.4.8RC** and **ngspice-47**, and Lab 01 has you check both versions.
 
 > **Warning:** the image's default PDK is not SKY130. If you launch XSchem without changing it,

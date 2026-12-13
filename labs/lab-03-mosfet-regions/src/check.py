@@ -2,7 +2,7 @@
 """AD103 Lab 03 verdict.
 
 Recomputes the nine numbers this lab is built on and compares each with the
-reference run recorded on hpretl/iic-osic-tools:2026.08. Prints them whether it
+reference run recorded on hpretl/iic-osic-tools:2026.11. Prints them whether it
 passes or fails, because the numbers are the point and a bare PASS teaches
 nothing.
 
